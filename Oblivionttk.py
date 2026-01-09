@@ -1021,7 +1021,6 @@ def defragment_task():
     app.after(0, open_defrag_dialog)
     append_console(msgs)
 
-
 # -----------------------------
 # ANTIVIRUS SCAN
 # -----------------------------
